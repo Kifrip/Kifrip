@@ -8,6 +8,8 @@ I’m a DevOps engineer who makes games. I work with Kubernetes, AWS, and GitOps
 - **[Game Publisher](https://github.com/procrastinate-games/game-publisher)** — shared release tooling for browser games. Fixes to the shared script can ship through one portal deploy instead of requiring a new release for each game.
 - **[Procrastinate Games](https://procrastinate.games/)** — my collection of short games you can play in your browser.
 
+  [![Three game cards from the Procrastinate Games catalog](assets/procrastinate-games-catalog.jpg)](https://procrastinate.games/)
+
 ## Game jams
 
 Games I’ve made with friends and teammates at jams in Latvia and Sweden:
