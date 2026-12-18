@@ -7,10 +7,11 @@ I’m a DevOps engineer who makes games. I work with Kubernetes, AWS, and GitOps
 - **[Terensi World](https://terensi.world/)** — I built and launched a website for a fantasy author’s world.
 
   <a href="https://terensi.world/en"><img src="assets/terensi-world-moon-harbor.jpg" width="600" alt="Moon Harbor on the English Terensi World homepage"></a>
-- **[Game Publisher](https://github.com/procrastinate-games/game-publisher)** — shared release tooling for browser games. Fixes to the shared script can ship through one portal deploy instead of requiring a new release for each game.
 - **[Procrastinate Games](https://procrastinate.games/)** — my collection of short games you can play in your browser.
 
   [![Three 3D game cards from the Procrastinate Games catalog](assets/procrastinate-games-catalog-3d.jpg)](https://procrastinate.games/)
+
+  [How I automated publishing for these games: Game Publisher](https://github.com/procrastinate-games/game-publisher#case-study-fix-cloud-saves-without-republishing-every-game).
 
 ## Game jams
 
