@@ -1,11 +1,19 @@
 # Anton Muzichkin
 
-I’m a DevOps engineer. I work with Kubernetes, AWS, and GitOps, and I make small browser games on the side. I enjoy building the tools that get those games from a repo to something people can play.
+I’m a DevOps engineer who makes games. I work with Kubernetes, AWS, and GitOps, and I like both sides of shipping a game: making something fun to play and making it easy to release.
 
 ## Selected projects
 
-- **[Terensi World](https://terensi.world/)** — I built and launched a bilingual website for a fantasy author’s world, with a web comic reader and playable browser games.
+- **[Terensi World](https://terensi.world/)** — I built and launched a website for a fantasy author’s world.
 - **[Game Publisher](https://github.com/procrastinate-games/game-publisher)** — shared release tooling for browser games. Fixes to the shared script can ship through one portal deploy instead of requiring a new release for each game.
 - **[Procrastinate Games](https://procrastinate.games/)** — my collection of short browser games. Start with [Ghost Lift](https://procrastinate.games/games/ghost-lift/). The code lives in the [procrastinate-games organization](https://github.com/procrastinate-games).
+
+## Game jams
+
+Three years of [Global Game Jam in Riga](https://globalgamejam.org/users/kifrip), three very different games:
+
+- **2026 · [Maskforge: The Vicious Cycle](https://globalgamejam.org/games/2026/maskforge-7):** a top-down action game where every boss you defeat gives you a mask with a new power.
+- **2025 · [Bubble Trouble](https://globalgamejam.org/games/2025/bubble-trouble-4):** a competitive bubble shooter made by a team of twelve.
+- **2024 · [Funny DeathRun](https://globalgamejam.org/games/2024/funny-deathrun-1):** a three-level Unity obstacle course where the jokes can get in your way. [Source code](https://github.com/Kifrip/DeathRunGGJ/).
 
 [DevOps Wizards](https://devops-wizards.eu/)
